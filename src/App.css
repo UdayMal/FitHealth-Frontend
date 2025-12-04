@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  position: relative;
+  color: white;
+}
+
+/* Background Video */
+.background-video {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 19px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ff99;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-top: 150px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background: #00ff99;
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.cta-button:hover {
+  background: #00cc77;
+}
+
+/* Sections */
+.section {
+  padding: 60px 20px;
+  background: rgba(0,0,0,0.8);
+  margin: 20px 0;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.section p, .section ul {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+ul {
+  list-style: square;
+  padding: 0;
+  list-style-position: inside;
+}
+
+ul li {
+  margin: 10px 0;
+  /* text-align: center; */
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+.form input, .form button,.form select {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+.form button {
+  background: #00ff99;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #00cc77;
+}
+
+.form select {
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+}
+
+/* Navbar Buttons */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-buttons .btn-login,
+.nav-buttons .btn-signup {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+/* Login button (outlined) */
+.btn-login {
+  border: 2px solid #00ff99;
+  color: #00ff99;
+  background: transparent;
+}
+
+.btn-login:hover {
+  background: #00ff99;
+  color: black;
+}
+
+/* Signup button (filled) */
+.btn-signup {
+  background: #00ff99;
+  color: black;
+  border: 2px solid #00ff99;
+}
+
+.btn-signup:hover {
+  background: #00cc77;
+  border-color: #00cc77;
+}
